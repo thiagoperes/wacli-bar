@@ -1,0 +1,25 @@
+import os
+app=os.path.abspath('notarized/Wacli Bar.app')
+format='UDZO'
+compression_level=9
+filesystem='HFS+'
+size='165M'
+files=[app]
+symlinks={'Applications':'/Applications'}
+icon=os.path.join(app,'Contents','Resources','AppIcon.icns')
+background=os.path.abspath('Install.png')
+default_view='icon-view'
+icon_size=120
+text_size=14
+window_rect=((160,145),(664,452))
+icon_locations={'Wacli Bar.app':(170,203),'Applications':(494,203)}
+show_status_bar=False
+show_tab_view=False
+show_toolbar=False
+show_pathbar=False
+show_sidebar=False
+show_icon_preview=False
+show_item_info=False
+include_icon_view_settings=True
+include_list_view_settings=False
+hide_extensions=[]
